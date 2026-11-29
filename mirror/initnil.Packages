@@ -225,23 +225,6 @@ Author: Netskao
 Name: DisableBottomBarLRSwipe
 Sileodepiction: https://jailrepo.initnil.com/api?Package=com.netskao.disablebottombarlrswipe
 
-Package: com.netskao.evilmeowcrack
-Version: 1.1-2
-Architecture: iphoneos-arm64
-Maintainer: Nets
-Installed-Size: 108
-Depends: firmware (>= 15.0), mobilesubstrate
-Filename: debs/com.netskao.evilmeowcrack_1.1-2_iphoneos-arm64.deb
-Size: 22448
-MD5sum: 015d9d57d263471c4980e4642cd28d31
-SHA1: 7e1256af8b7bb39858e0d59dc4d6d072b934d6eb
-SHA256: 36bb66eca73b316bea83f04e5b7f63273c45b345c3db89a95e54054b1dc85f5d
-Section: Netskao-Tweaks
-Description: 让我喵喵解锁会员, 支持1.6.8及以上版本(当前最新版1.7.0已测试)
-Author: Netskao
-Name: 让我喵喵 Crack
-Sileodepiction: https://jailrepo.initnil.com/api?Package=com.netskao.evilmeowcrack
-
 Package: com.netskao.filzacrack
 Version: 1.1-9
 Architecture: iphoneos-arm64
