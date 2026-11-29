@@ -15,18 +15,35 @@
         "removed": []
       },
       "initial": true
+    },
+    {
+      "time": "2026-11-29T06:37:45Z",
+      "packages": 56,
+      "fingerprint": "69302bc401e99488",
+      "changes": {
+        "added": [],
+        "updated": [
+          {
+            "package": "com.initnil.imgplaycrack",
+            "name": "ImgPlay Crack",
+            "from": "1.1-1",
+            "to": "1.1-2"
+          }
+        ],
+        "removed": []
+      }
     }
   ],
-  "last_sync": "2026-11-28T19:45:35Z",
+  "last_sync": "2026-11-29T06:37:45Z",
   "package_count": 56,
-  "last_fingerprint": "94c8193c20a5253d",
+  "last_fingerprint": "69302bc401e99488",
   "last_packages": {
     "com.initnil.flreadercrack": {
       "version": "1.1-1",
       "name": "千阅 Crack"
     },
     "com.initnil.imgplaycrack": {
-      "version": "1.1-1",
+      "version": "1.1-2",
       "name": "ImgPlay Crack"
     },
     "com.netskao.awemealwaysshowtime": {
