@@ -901,25 +901,6 @@ Description: 新大洲本田蓝牙无感解锁，直接跑在 SpringBoard 内，
 Author: jibamao
 Name: Sundiro BLE Unlock (SpringBoard)
 
-Package: com.minis.luobo4
-Sileodepiction: https://gan-jibamao.github.io/depictions/com.minis.luobo4.json
-Version: 2.9.5
-Architecture: iphoneos-arm64e
-Maintainer: 几把毛
-Filename: debs/com.minis.luobo4_2.9.5_iphoneos-arm64e.deb
-Size: 10698
-MD5sum: e717c473a97f50edc269d3524d29f7a8
-SHA1: 2c0c22a8c94a9af250ea41fa3e5ae7a49c5b3179
-SHA256: 33e6906bb4a3f2e3a35b9279273c8c673ace25ef2e6eac95576382934b977e61
-Section: Tweaks
-Priority: optional
-Description: 保卫萝卜4 辅助
- 15 倍速 / 怪物一击必杀 / 建筑秒杀 / 塔出生满级
- 塔伤害 x100 / 萝卜无敌 / 无限体力 / 资源拉满
- 卸载插件即自动还原，不留痕迹
-Author: 几把毛
-Name: 萝卜助手
-
 Package: com.mlgm.filzapatch
 Sileodepiction: https://gan-jibamao.github.io/depictions/com.mlgm.filzapatch.json
 Version: 1.1.2-2
@@ -991,3 +972,21 @@ Section: Tweaks
 Description: 禁用抖音 AWE 框架的动态补丁（热更新）数据模型 AWEDynamicPatchModel，热更新补丁静默失效。从 DouyinHelper 2.2-6 提取。
 Author: xuuz
 Name: 禁用抖音热更新
+
+Package: com.minis.luobo4
+Version: 2.9.5
+Architecture: iphoneos-arm64e
+Maintainer: 几把毛
+Installed-Size: 40
+Depends: firmware (>= 15.0)
+Filename: debs/com.minis.luobo4_2.9.5_iphoneos-arm64e.deb
+Size: 10698
+MD5sum: e717c473a97f50edc269d3524d29f7a8
+SHA1: 0000000000000000000000000000000000000000
+SHA256: 33e6906bb4a3f2e3a35b9279273c8c673ace25ef2e6eac95576382934b977e61
+Section: Tweaks
+Description: 保卫萝卜4 辅助：15倍速 / 怪物一击必杀 / 建筑秒杀 / 塔出生满级 / 塔伤害x100 / 萝卜无敌 / 无限体力 / 资源拉满 / 卸载即还原
+Author: 几把毛
+Name: 萝卜助手
+Tag: purpose::extension
+
