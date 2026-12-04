@@ -1,21 +1,21 @@
-Origin: jibamao
-Label: 几把毛源
+Origin: 做爱
+Label: 做爱
 Suite: stable
 Version: 1.0
 Codename: ios
 Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 Components: main
-Description: 个人自用插件源 - 萝卜助手 / 高德净化 / 弹壳特攻队等
+Description: My Sileo repository
 
 MD5Sum:
- 9fbe96105542c7a693457bdf06ebf05a 38375 Packages
- 3e7599e24db19d9083b1d003fbc88a7b 10782 Packages.gz
- c0fe4560bea883021109d74d825be94a 9970 Packages.bz2
+ d4dcd975ab371ce370de5584d3f706d6 39082 Packages
+ 173c6d0851a3142339a99a23b4851235 11039 Packages.gz
+ d052f163b2c6dc40b8688d33b54b3d16 10210 Packages.bz2
 SHA1:
- 9988aab4208efef4baacecf47c9784a2f6966a89 38375 Packages
- 12ba031745c7552deb77fa04f94e2e331579278d 10782 Packages.gz
- bb5e84cebae8b1bfc2098bf9c2eab736001731cd 9970 Packages.bz2
+ 22ff911e0efbcb92a71142d9f8b1bef01da32b5c 39082 Packages
+ 5a8fdede7374d03ae878968b2e94559797033e7d 11039 Packages.gz
+ 415bbf13325981ae035e5e12df4fa031ee0fd6fa 10210 Packages.bz2
 SHA256:
- 30f0507c62cf17a899490ae33451f5b03bfd3d821310484429260625d04c97ee 38375 Packages
- f9996ea6c0769c51c1c5c648c4c500a916e308cf9fc6e12b7d37eec2afdb29b9 10782 Packages.gz
- 2fb06e5e2ba0ee16736d3e4687d2ec26a80ada4af46527bbd21e0399da55075c 9970 Packages.bz2
+ b962baae846a9a8c93432c5fee2ce94bd2a23fb9bd3b4d0894a6590f52b181e6 39082 Packages
+ 0ec5df373501a36f6ac906e77dbb80b96a9ec02bcebb5526b35a76be5d74d9bf 11039 Packages.gz
+ fdfedc4178ab36e75451d7f17ada55b741cedaf54911fa67cee3702bdd364d4f 10210 Packages.bz2
