@@ -1,1 +1,86 @@
-{"minVersion": "0.1", "tintColor": "#1F91DC", "class": "DepictionTabView", "tabs": [{"tabname": "Details", "class": "DepictionStackView", "views": [{"class": "DepictionMarkdownView", "useRawFormat": true, "markdown": "保卫萝卜4 辅助<br> 15 倍速 / 怪物一击必杀 / 建筑秒杀 / 塔出生满级<br> 塔伤害 x100 / 萝卜无敌 / 无限体力 / 资源拉满<br> 卸载插件即自动还原，不留痕迹"}, {"class": "DepictionTableTextView", "title": "作者", "text": "几把毛"}, {"class": "DepictionTableTextView", "title": "版本", "text": "2.9.5"}, {"class": "DepictionTableTextView", "title": "架构", "text": "iphoneos-arm64e"}]}]}
+{
+ "minVersion": "0.1",
+ "tintColor": "#48C774",
+ "class": "DepictionTabView",
+ "tabs": [
+  {
+   "tabname": "详情",
+   "class": "DepictionStackView",
+   "views": [
+    {
+     "class": "DepictionLabelView",
+     "text": "萝卜助手",
+     "fontWeight": "bold",
+     "fontSize": 26,
+     "useMargins": true,
+     "margins": "{10,0,2,0}"
+    },
+    {
+     "class": "DepictionLabelView",
+     "text": "保卫萝卜4 · 1.4.1 · 越狱插件",
+     "fontSize": 13,
+     "textColor": "#888888",
+     "useMargins": true,
+     "margins": "{10,0,12,0}"
+    },
+    {
+     "class": "DepictionSpacerView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "useRawFormat": true,
+     "markdown": "### 功能一览\n\n**战斗**\n- 15 倍速 — 全局流速可调（1/5/10/15/30）\n- 怪物一击必杀 — 伤害取 max(伤害x1000, 当前血量x2)，118 个怪物子类全覆盖\n- 建筑秒杀 — 260+ 个障碍物子类扣血即归零\n- 塔伤害 x100 — 可调倍率\n\n**防御**\n- 萝卜无敌 — 血量锁定 99999\n- 塔出生满级 — 1->3 级直接满级出土\n\n**资源**\n- 无限体力 — 同步改写服务器下发的体力数据\n- 资源拉满 — 宝石 999999 / 金币 9999999\n- 反作弊关闭 — 12 项检测全部失效\n\n### 特点\n\n纯 Lua 注入，不写 dylib、不 patch 二进制、不碰签名。\n卸载即还原，不留痕迹。\n\n### 已知问题\n\n- 设置面板的开关按钮在某些场景下无响应（功能默认全开，不影响使用）\n- 自动造塔 / 自动下一关未实装\n"
+    },
+    {
+     "class": "DepictionSpacerView"
+    },
+    {
+     "class": "DepictionLabelView",
+     "text": "插件信息",
+     "fontWeight": "semibold",
+     "fontSize": 16,
+     "useMargins": true,
+     "margins": "{10,0,8,0}"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "包名",
+     "text": "com.minis.luobo4"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "版本",
+     "text": "2.9.5"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "架构",
+     "text": "iphoneos-arm64e"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "大小",
+     "text": "10.45 KB"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "作者",
+     "text": "几把毛"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "系统要求",
+     "text": "iOS 15.0+ · 需越狱"
+    },
+    {
+     "class": "DepictionSpacerView"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "useRawFormat": true,
+     "markdown": "<p align=\"center\" style=\"font-size:12px;color:#999;\">仅供学习研究，请勿用于商业用途</p>"
+    }
+   ]
+  }
+ ]
+}
