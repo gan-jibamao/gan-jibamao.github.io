@@ -939,6 +939,25 @@ Name: 萝卜助手
 
 Package: com.minis.luobo4
 Sileodepiction: https://gan-jibamao.github.io/depictions/com.minis.luobo4.json
+Version: 2.10.7
+Architecture: iphoneos-arm64e
+Maintainer: 几把毛
+Filename: debs/com.minis.luobo4_2.10.7_iphoneos-arm64e.deb
+Size: 23410
+MD5sum: 0a80d09d60bf3b0d00616b9add03ebe2
+SHA1: 8410cc918e581d9dfe0ba02a9f496574b4e9a57f
+SHA256: 0f5518f5424ba4601da3c28fa248fb257da1f53bc8652a23ac490e119f4618d0
+Section: Tweaks
+Priority: optional
+Description: 保卫萝卜4 辅助
+ 15 倍速 / 怪物一击必杀 / 建筑秒杀 / 塔出生满级
+ 塔伤害 x100 / 萝卜无敌 / 无限体力 / 资源拉满
+ 卸载插件即自动还原，不留痕迹
+Author: 几把毛
+Name: 萝卜助手
+
+Package: com.minis.luobo4
+Sileodepiction: https://gan-jibamao.github.io/depictions/com.minis.luobo4.json
 Version: 2.9.5
 Architecture: iphoneos-arm64e
 Maintainer: 几把毛
