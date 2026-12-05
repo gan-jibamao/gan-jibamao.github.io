@@ -920,6 +920,25 @@ Name: 弹壳特攻队助手
 
 Package: com.minis.luobo4
 Sileodepiction: https://gan-jibamao.github.io/depictions/com.minis.luobo4.json
+Version: 2.10.3
+Architecture: iphoneos-arm64e
+Maintainer: 几把毛
+Filename: debs/com.minis.luobo4_2.10.3_iphoneos-arm64e.deb
+Size: 22820
+MD5sum: 17bf11b5362302bd4c208d0369bf742e
+SHA1: 2666b9f91e492219f8194b3b48b6d6c27d6c8d3b
+SHA256: 20714c96c78fee095382911a6676d75fc941d13935ccce6cda9fd7a34054c960
+Section: Tweaks
+Priority: optional
+Description: 保卫萝卜4 辅助
+ 15 倍速 / 怪物一击必杀 / 建筑秒杀 / 塔出生满级
+ 塔伤害 x100 / 萝卜无敌 / 无限体力 / 资源拉满
+ 卸载插件即自动还原，不留痕迹
+Author: 几把毛
+Name: 萝卜助手
+
+Package: com.minis.luobo4
+Sileodepiction: https://gan-jibamao.github.io/depictions/com.minis.luobo4.json
 Version: 2.9.5
 Architecture: iphoneos-arm64e
 Maintainer: 几把毛
