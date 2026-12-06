@@ -920,14 +920,14 @@ Name: 弹壳特攻队助手
 
 Package: com.minis.luobo4
 Sileodepiction: https://gan-jibamao.github.io/depictions/com.minis.luobo4.json
-Version: 2.10.3
+Version: 2.10.10
 Architecture: iphoneos-arm64e
 Maintainer: 几把毛
-Filename: debs/com.minis.luobo4_2.10.3_iphoneos-arm64e.deb
-Size: 22820
-MD5sum: 17bf11b5362302bd4c208d0369bf742e
-SHA1: 2666b9f91e492219f8194b3b48b6d6c27d6c8d3b
-SHA256: 20714c96c78fee095382911a6676d75fc941d13935ccce6cda9fd7a34054c960
+Filename: debs/com.minis.luobo4_2.10.10_iphoneos-arm64e.deb
+Size: 23738
+MD5sum: cbe275ef3c755315d5bda09e6b60a493
+SHA1: c8bf4bfa492ee12213cd01fe0c77e199454a05de
+SHA256: 307c387cc2db3f6f4194179b067ac00b6e1927a5de2b4a516181f0882fa07912
 Section: Tweaks
 Priority: optional
 Description: 保卫萝卜4 辅助
