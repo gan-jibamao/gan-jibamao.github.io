@@ -602,6 +602,26 @@ Description: 解除温控，一切从简即可。支持命令行切换模式：i
 Author: be-huge & doimty
 Name: insulation
 
+Package: com.doimty.insulation
+Sileodepiction: https://gan-jibamao.github.io/depictions/com.doimty.insulation.json
+Version: 0.1.43.3
+Architecture: iphoneos-arm64e
+Maintainer: doimty
+Installed-Size: 864
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.be-huge.insulation
+Replaces: com.be-huge.insulation
+Provides: com.be-huge.insulation
+Filename: debs/com.doimty.insulation_0.1.43.3_iphoneos-arm64e.deb
+Size: 87180
+MD5sum: 290e936b63072a47f916f8a6fbdac2b1
+SHA1: 294378e91975d5b9e3d72aad1894a87cb1b19fad
+SHA256: 0f91cecc05b7d80e9e7ac6bf50f0cbba05d81640d4b3400c3ff58bda02922a29
+Section: Tweaks
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
+Author: be-huge & doimty
+Name: insulation
+
 Package: com.doimty.promotion
 Sileodepiction: https://gan-jibamao.github.io/depictions/com.doimty.promotion.json
 Version: 1.0.11
@@ -913,6 +933,24 @@ SHA1: 4a95bbf86f481427c798a1983c8f185683743f83
 SHA256: 0c2e3c93000846a44220af2de7395744252560ccc461e5b98c09efe5d6f32d84
 Section: Tweaks
 Description: 弹壳特攻队游戏辅助 — 看广告奖励直发（9 个入口）
+ v0.51.1: 满级技能改为只 hook LearnSkill，不再污染升级候选�
+ 卸载即还原
+Author: 几把毛
+Name: 弹壳特攻队助手
+
+Package: com.minis.dankeprobe
+Sileodepiction: https://gan-jibamao.github.io/depictions/com.minis.dankeprobe.json
+Version: 0.51.5
+Architecture: iphoneos-arm64e
+Maintainer: minis
+Filename: debs/com.minis.dankeprobe_0.51.5_iphoneos-arm64e.deb
+Size: 23040
+MD5sum: 91e573a3f6827b9dd5665c1ca46b6410
+SHA1: 987bd0908c608347a5ee8503acbc9852c79c7e7c
+SHA256: 59183c2be0a0f40eed23970a59319a936382553b2a0f4b22252a423da7d69538
+Section: Tweaks
+Description: 弹壳特攻队游戏辅助 — 看广告奖励直发（9 个入口）
+ v0.51.5: 链满级判定 hook（进化优先）+ 满配预设 + 具名属性方法直改
  v0.51.1: 满级技能改为只 hook LearnSkill，不再污染升级候选�
  卸载即还原
 Author: 几把毛
