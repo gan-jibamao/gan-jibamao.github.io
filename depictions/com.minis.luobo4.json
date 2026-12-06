@@ -1,1 +1,33 @@
-{"minVersion": "0.1", "tintColor": "#1F91DC", "class": "DepictionTabView", "tabs": [{"tabname": "Details", "class": "DepictionStackView", "views": [{"class": "DepictionMarkdownView", "useRawFormat": true, "markdown": "保卫萝卜4 辅助<br> 15 倍速 / 怪物一击必杀 / 建筑秒杀 / 塔出生满级<br> 塔伤害 x100 / 萝卜无敌 / 无限体力 / 资源拉满<br> 卸载插件即自动还原，不留痕迹"}, {"class": "DepictionTableTextView", "title": "作者", "text": "几把毛"}, {"class": "DepictionTableTextView", "title": "版本", "text": "2.9.5"}, {"class": "DepictionTableTextView", "title": "架构", "text": "iphoneos-arm64e"}]}]}
+{
+ "minVersion": "0.1",
+ "tintColor": "#1F91DC",
+ "class": "DepictionTabView",
+ "tabs": [
+  {
+   "tabname": "Details",
+   "class": "DepictionStackView",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "useRawFormat": true,
+     "markdown": "保卫萝卜4 辅助<br> 15 倍速 / 怪物一击必杀 / 建筑秒杀 / 塔出生满级<br> 塔伤害 x100 / 萝卜无敌 / 无限体力 / 资源拉满<br> 卸载插件即自动还原，不留痕迹"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "作者",
+     "text": "几把毛"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "版本",
+     "text": "2.10.10"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "架构",
+     "text": "iphoneos-arm64e"
+    }
+   ]
+  }
+ ]
+}
