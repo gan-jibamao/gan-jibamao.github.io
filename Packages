@@ -977,14 +977,14 @@ Name: 萝卜助手
 
 Package: com.minis.luobo4
 Sileodepiction: https://gan-jibamao.github.io/depictions/com.minis.luobo4.json
-Version: 2.10.24
+Version: 2.10.8
 Architecture: iphoneos-arm64e
 Maintainer: 几把毛
-Filename: debs/com.minis.luobo4_2.10.24_iphoneos-arm64e.deb
-Size: 25810
-MD5sum: ae9dfdc78710714bcdd96af7fac669a5
-SHA1: 8927d7ed7e9954e90ae367e830232defe64de530
-SHA256: ebe3f4897870bef2bc7eddb75fc3a386788d7905e65cd6073fa335d1ff7476ab
+Filename: debs/com.minis.luobo4_2.10.8_iphoneos-arm64e.deb
+Size: 23424
+MD5sum: 806492f75b39c5bba13c3343a0221133
+SHA1: dd80e7028e24590c168d4f09c4461e1fed5ffa8d
+SHA256: ca49dfbf068681f6c2be658bd063186df4aef4170daf789a1a96b1adc22a1525
 Section: Tweaks
 Priority: optional
 Description: 保卫萝卜4 辅助
@@ -996,14 +996,14 @@ Name: 萝卜助手
 
 Package: com.minis.luobo4
 Sileodepiction: https://gan-jibamao.github.io/depictions/com.minis.luobo4.json
-Version: 2.10.8
+Version: 2.9.5
 Architecture: iphoneos-arm64e
 Maintainer: 几把毛
-Filename: debs/com.minis.luobo4_2.10.8_iphoneos-arm64e.deb
-Size: 23424
-MD5sum: 806492f75b39c5bba13c3343a0221133
-SHA1: dd80e7028e24590c168d4f09c4461e1fed5ffa8d
-SHA256: ca49dfbf068681f6c2be658bd063186df4aef4170daf789a1a96b1adc22a1525
+Filename: debs/com.minis.luobo4_2.9.5_iphoneos-arm64e.deb
+Size: 10698
+MD5sum: e717c473a97f50edc269d3524d29f7a8
+SHA1: 2c0c22a8c94a9af250ea41fa3e5ae7a49c5b3179
+SHA256: 33e6906bb4a3f2e3a35b9279273c8c673ace25ef2e6eac95576382934b977e61
 Section: Tweaks
 Priority: optional
 Description: 保卫萝卜4 辅助
