@@ -622,6 +622,26 @@ Description: 解除温控，一切从简即可。支持命令行切换模式：i
 Author: be-huge & doimty
 Name: insulation
 
+Package: com.doimty.insulation
+Sileodepiction: https://gan-jibamao.github.io/depictions/com.doimty.insulation.json
+Version: 0.1.43.5
+Architecture: iphoneos-arm64e
+Maintainer: doimty
+Installed-Size: 916
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.be-huge.insulation
+Replaces: com.be-huge.insulation
+Provides: com.be-huge.insulation
+Filename: debs/com.doimty.insulation_0.1.43.5_iphoneos-arm64e.deb
+Size: 104198
+MD5sum: ca70dab0aeb23cd3847444a627b14a2e
+SHA1: 9c90e169091510c91dff9c6bdd370cb5a363c45a
+SHA256: a430d32cbddcad8e0c3a55f4dd4af425207cc78c8c913c3b9fdbce592cff95e7
+Section: Tweaks
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
+Author: be-huge & doimty
+Name: insulation
+
 Package: com.doimty.promotion
 Sileodepiction: https://gan-jibamao.github.io/depictions/com.doimty.promotion.json
 Version: 1.0.11
