@@ -48,12 +48,38 @@
           }
         ]
       }
+    },
+    {
+      "time": "2026-12-12T05:32:27Z",
+      "packages": 65,
+      "fingerprint": "f86836842c6e68b5",
+      "changes": {
+        "added": [
+          {
+            "package": "com.initnil.dazzcameracrack",
+            "version": "1.1-1",
+            "name": "DazzCamera Crack"
+          }
+        ],
+        "updated": [],
+        "removed": [
+          {
+            "package": "com.netskao.dazzcameracrack",
+            "version": "1.1-6",
+            "name": "DazzCamera Crack"
+          }
+        ]
+      }
     }
   ],
-  "last_sync": "2026-12-11T09:01:43Z",
-  "package_count": 64,
-  "last_fingerprint": "a7eb96f3900bb829",
+  "last_sync": "2026-12-12T05:32:27Z",
+  "package_count": 65,
+  "last_fingerprint": "f86836842c6e68b5",
   "last_packages": {
+    "com.initnil.dazzcameracrack": {
+      "version": "1.1-1",
+      "name": "DazzCamera Crack"
+    },
     "com.initnil.flreadercrack": {
       "version": "1.1-1",
       "name": "千阅 Crack"
@@ -97,10 +123,6 @@
     "com.netskao.classickeyboardxs": {
       "version": "1.1-9",
       "name": "ClassicKeyboardXS"
-    },
-    "com.netskao.dazzcameracrack": {
-      "version": "1.1-6",
-      "name": "DazzCamera Crack"
     },
     "com.netskao.disablebottombarlrswipe": {
       "version": "1.1-2",
