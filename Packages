@@ -488,23 +488,6 @@ Name: ColorSubstitute
 Package: com.82flex.colorsubstitute
 Sileodepiction: https://gan-jibamao.github.io/depictions/com.82flex.colorsubstitute.json
 Version: 0.4.1
-Architecture: iphoneos-arm64e
-Maintainer: 82Flex <82flex@gmail.com>
-Installed-Size: 400
-Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
-Filename: debs/com.82flex.colorsubstitute_0.4.1_iphoneos-arm64e.deb
-Size: 32418
-MD5sum: 6170ad2b20ea8bec0defba96696f32ac
-SHA1: 90b2e8f3ab4f3a7c1ffa15399e7dac7532e35bde
-SHA256: 7c409ded5103294a7a1b8d53df6b0db393a04ebc8ec10151863ed05f35f98b3a
-Section: Tweaks
-Description: Face ID animation colorizer, with a settings panel.
-Author: 82Flex <82flex@gmail.com>
-Name: ColorSubstitute
-
-Package: com.82flex.colorsubstitute
-Sileodepiction: https://gan-jibamao.github.io/depictions/com.82flex.colorsubstitute.json
-Version: 0.4.1
 Architecture: iphoneos-arm64
 Maintainer: 82Flex <82flex@gmail.com>
 Installed-Size: 400
@@ -514,6 +497,23 @@ Size: 32492
 MD5sum: cc1a8e6c42623fd77644a04535efd1e7
 SHA1: f9ba71c395a75fb6d48d79006e9047bdde350948
 SHA256: 1a8015575267687186c31734ed2199479d2feb6ebd8cf5e53dfe71f918866e29
+Section: Tweaks
+Description: Face ID animation colorizer, with a settings panel.
+Author: 82Flex <82flex@gmail.com>
+Name: ColorSubstitute
+
+Package: com.82flex.colorsubstitute
+Sileodepiction: https://gan-jibamao.github.io/depictions/com.82flex.colorsubstitute.json
+Version: 0.4.1
+Architecture: iphoneos-arm64e
+Maintainer: 82Flex <82flex@gmail.com>
+Installed-Size: 400
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Filename: debs/com.82flex.colorsubstitute_0.4.1_iphoneos-arm64e.deb
+Size: 32418
+MD5sum: 6170ad2b20ea8bec0defba96696f32ac
+SHA1: 90b2e8f3ab4f3a7c1ffa15399e7dac7532e35bde
+SHA256: 7c409ded5103294a7a1b8d53df6b0db393a04ebc8ec10151863ed05f35f98b3a
 Section: Tweaks
 Description: Face ID animation colorizer, with a settings panel.
 Author: 82Flex <82flex@gmail.com>
@@ -606,26 +606,6 @@ Name: insulation
 
 Package: com.doimty.insulation
 Sileodepiction: https://gan-jibamao.github.io/depictions/com.doimty.insulation.json
-Version: 0.1.43.3
-Architecture: iphoneos-arm64e
-Maintainer: doimty
-Installed-Size: 864
-Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
-Conflicts: com.be-huge.insulation
-Replaces: com.be-huge.insulation
-Provides: com.be-huge.insulation
-Filename: debs/com.doimty.insulation_0.1.43.3_iphoneos-arm64e.deb
-Size: 87180
-MD5sum: 290e936b63072a47f916f8a6fbdac2b1
-SHA1: 294378e91975d5b9e3d72aad1894a87cb1b19fad
-SHA256: 0f91cecc05b7d80e9e7ac6bf50f0cbba05d81640d4b3400c3ff58bda02922a29
-Section: Tweaks
-Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
-Author: be-huge & doimty
-Name: insulation
-
-Package: com.doimty.insulation
-Sileodepiction: https://gan-jibamao.github.io/depictions/com.doimty.insulation.json
 Version: 0.1.43.5
 Architecture: iphoneos-arm64e
 Maintainer: doimty
@@ -659,6 +639,27 @@ Size: 104898
 MD5sum: 7ee992db5a14c5c8dcaa0c28e4578ce1
 SHA1: ad02828231f924ee5120a516347e4e277023d80e
 SHA256: 8f58ae91259974f1ee0ca1e7d6bfcc1972e362269fce822818c8c38f5abe029e
+Section: Tweaks
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
+Author: be-huge & doimty
+Name: insulation
+
+Package: com.doimty.insulation
+Sileodepiction: https://gan-jibamao.github.io/depictions/com.doimty.insulation.json
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: doimty
+Installed-Size: 968
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Recommends: com.opa334.ccsupport
+Conflicts: com.be-huge.insulation
+Replaces: com.be-huge.insulation
+Provides: com.be-huge.insulation
+Filename: debs/com.doimty.insulation_1.0.0_iphoneos-arm64e.deb
+Size: 116666
+MD5sum: 0a602d4265eaef0cddf67921c580a68c
+SHA1: 7d945eea2d6c561f7895f096fd147ea91b2328e0
+SHA256: da68a3a4604a185aeb7159e68e8d75387a435186f70f0257c16d1fd8df9b4041
 Section: Tweaks
 Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
 Author: be-huge & doimty
@@ -890,25 +891,6 @@ Name: GaodeClean 高德精简
 Package: com.jibamao.spsundiro
 Sileodepiction: https://gan-jibamao.github.io/depictions/com.jibamao.spsundiro.json
 Version: 1.2.3
-Architecture: iphoneos-arm64e
-Maintainer: jibamao
-Installed-Size: 220
-Depends: mobilesubstrate
-Conflicts: com.huayuarc.spsundiro
-Replaces: com.huayuarc.spsundiro
-Filename: debs/com.jibamao.spsundiro_1.2.3_iphoneos-arm64e.deb
-Size: 23634
-MD5sum: a03b00b3a8cd0723bce3fd31212165f7
-SHA1: f8100c40b2eeaab095686fb6f044a21f9c1630a3
-SHA256: 60f1e1d017a777c0dd0b8a8500f4b4fe7edf6cae455bdd262fa046685957b94d
-Section: Tweaks
-Description: 新大洲本田蓝牙无感解锁，直接跑在 SpringBoard 内，不依赖官方 App。解锁协议完全离线（49 组配对 + 4 帧报文），不联网、不采集数据。安全阀：创建 /var/mobile/Library/Preferences/com.jibamao.spsundiro.off 后注销桌面即停用。
-Author: jibamao
-Name: Sundiro BLE Unlock (SpringBoard)
-
-Package: com.jibamao.spsundiro
-Sileodepiction: https://gan-jibamao.github.io/depictions/com.jibamao.spsundiro.json
-Version: 1.2.3
 Architecture: iphoneos-arm64
 Maintainer: jibamao
 Installed-Size: 220
@@ -927,18 +909,18 @@ Name: Sundiro BLE Unlock (SpringBoard)
 
 Package: com.jibamao.spsundiro
 Sileodepiction: https://gan-jibamao.github.io/depictions/com.jibamao.spsundiro.json
-Version: 1.2.4
+Version: 1.2.3
 Architecture: iphoneos-arm64e
 Maintainer: jibamao
-Installed-Size: 236
+Installed-Size: 220
 Depends: mobilesubstrate
 Conflicts: com.huayuarc.spsundiro
 Replaces: com.huayuarc.spsundiro
-Filename: debs/com.jibamao.spsundiro_1.2.4_iphoneos-arm64e.deb
-Size: 23654
-MD5sum: 85efa2c80c05c3237a2089bfdba5fc8c
-SHA1: 9253e507d532574451dff624f9cc131976a5c524
-SHA256: cf798dbbb63566668dca019df3d341cd75292d40970053aae3fc60cce8305248
+Filename: debs/com.jibamao.spsundiro_1.2.3_iphoneos-arm64e.deb
+Size: 23634
+MD5sum: a03b00b3a8cd0723bce3fd31212165f7
+SHA1: f8100c40b2eeaab095686fb6f044a21f9c1630a3
+SHA256: 60f1e1d017a777c0dd0b8a8500f4b4fe7edf6cae455bdd262fa046685957b94d
 Section: Tweaks
 Description: 新大洲本田蓝牙无感解锁，直接跑在 SpringBoard 内，不依赖官方 App。解锁协议完全离线（49 组配对 + 4 帧报文），不联网、不采集数据。安全阀：创建 /var/mobile/Library/Preferences/com.jibamao.spsundiro.off 后注销桌面即停用。
 Author: jibamao
@@ -958,6 +940,25 @@ Size: 23632
 MD5sum: 24fa48bcce266defd7a7e6049e55604c
 SHA1: fc9345c071ae6f170f5ff2c082f3ebef22c12627
 SHA256: 6d59661f35aea3dee6b737a5dd56358e90b2a2956f490ec974f764f5d644e342
+Section: Tweaks
+Description: 新大洲本田蓝牙无感解锁，直接跑在 SpringBoard 内，不依赖官方 App。解锁协议完全离线（49 组配对 + 4 帧报文），不联网、不采集数据。安全阀：创建 /var/mobile/Library/Preferences/com.jibamao.spsundiro.off 后注销桌面即停用。
+Author: jibamao
+Name: Sundiro BLE Unlock (SpringBoard)
+
+Package: com.jibamao.spsundiro
+Sileodepiction: https://gan-jibamao.github.io/depictions/com.jibamao.spsundiro.json
+Version: 1.2.4
+Architecture: iphoneos-arm64e
+Maintainer: jibamao
+Installed-Size: 236
+Depends: mobilesubstrate
+Conflicts: com.huayuarc.spsundiro
+Replaces: com.huayuarc.spsundiro
+Filename: debs/com.jibamao.spsundiro_1.2.4_iphoneos-arm64e.deb
+Size: 23654
+MD5sum: 85efa2c80c05c3237a2089bfdba5fc8c
+SHA1: 9253e507d532574451dff624f9cc131976a5c524
+SHA256: cf798dbbb63566668dca019df3d341cd75292d40970053aae3fc60cce8305248
 Section: Tweaks
 Description: 新大洲本田蓝牙无感解锁，直接跑在 SpringBoard 内，不依赖官方 App。解锁协议完全离线（49 组配对 + 4 帧报文），不联网、不采集数据。安全阀：创建 /var/mobile/Library/Preferences/com.jibamao.spsundiro.off 后注销桌面即停用。
 Author: jibamao
