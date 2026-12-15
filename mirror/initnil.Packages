@@ -38,20 +38,20 @@ Name: 千阅 Crack
 Sileodepiction: https://jailrepo.initnil.com/api?Package=com.initnil.flreadercrack
 
 Package: com.initnil.imgplaycrack
-Version: 1.1-2
+Version: 1.1-3
 Architecture: iphoneos-arm64
 Maintainer: INITNIL
-Installed-Size: 884
+Installed-Size: 932
 Depends: firmware (>= 15.0), mobilesubstrate
 Conflicts: com.netskao.imgplaycrack
 Replaces: com.netskao.imgplaycrack
-Filename: debs/com.initnil.imgplaycrack_1.1-2_iphoneos-arm64.deb
-Size: 313040
-MD5sum: 21401ca1b3c0f2f5be96cac21a1f4d61
-SHA1: 542b2de93b86d95c213316802a7f3b3fdbf716ea
-SHA256: 02e2ca160e1976da0310e1275957208611d8ccb3095c2ed17053db131b814e49
+Filename: debs/com.initnil.imgplaycrack_1.1-3_iphoneos-arm64.deb
+Size: 320252
+MD5sum: cf24ee05d735059423626deac780e4a3
+SHA1: 03e0e5ff790d608d14aa57fafcf8d602c11e8b01
+SHA256: a09f2986d65e733e962469654d7e1087443a89d2f7fcb1c678d8f85f51247d51
 Section: INITNIL-Tweaks
-Description: ImgPlay Crack, Supports version 6.8.2 only
+Description: ImgPlay Crack, Supports version 6.8.0 or later
 Author: INITNIL
 Name: ImgPlay Crack
 Sileodepiction: https://jailrepo.initnil.com/api?Package=com.initnil.imgplaycrack
