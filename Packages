@@ -556,23 +556,6 @@ Name: ColorSubstitute
 Package: com.be-huge.insulation
 Sileodepiction: https://gan-jibamao.github.io/depictions/com.be-huge.insulation.json
 Version: 0.0.3
-Architecture: iphoneos-arm64e
-Maintainer: be-huge
-Installed-Size: 484
-Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2)
-Filename: debs/com.be-huge.insulation_0.0.3_iphoneos-arm64e.deb
-Size: 55684
-MD5sum: ab1f86df8034120327cc605912c7b035
-SHA1: a71a39700ffc10e5ce7a85e8862d92410934dc38
-SHA256: 9517499c4907c91362c53301b78b20dcac56b2d6319112502e907910698ff463
-Section: Tweaks
-Description: 解除温控，一切从简即可。代码已开源：https://github.com/be-huge/insulation
-Author: be-huge
-Name: insulation(解除温控)-roothide
-
-Package: com.be-huge.insulation
-Sileodepiction: https://gan-jibamao.github.io/depictions/com.be-huge.insulation.json
-Version: 0.0.3
 Architecture: iphoneos-arm64
 Maintainer: be-huge
 Installed-Size: 484
@@ -586,6 +569,23 @@ Section: Tweaks
 Description: 解除温控，一切从简即可。代码已开源：https://github.com/be-huge/insulation
 Author: be-huge
 Name: insulation(解除温控)-rootless
+
+Package: com.be-huge.insulation
+Sileodepiction: https://gan-jibamao.github.io/depictions/com.be-huge.insulation.json
+Version: 0.0.3
+Architecture: iphoneos-arm64e
+Maintainer: be-huge
+Installed-Size: 484
+Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2)
+Filename: debs/com.be-huge.insulation_0.0.3_iphoneos-arm64e.deb
+Size: 55684
+MD5sum: ab1f86df8034120327cc605912c7b035
+SHA1: a71a39700ffc10e5ce7a85e8862d92410934dc38
+SHA256: 9517499c4907c91362c53301b78b20dcac56b2d6319112502e907910698ff463
+Section: Tweaks
+Description: 解除温控，一切从简即可。代码已开源：https://github.com/be-huge/insulation
+Author: be-huge
+Name: insulation(解除温控)-roothide
 
 Package: com.be-huge.insulation
 Sileodepiction: https://gan-jibamao.github.io/depictions/com.be-huge.insulation.json
@@ -823,23 +823,6 @@ Name: GaodeClean 高德精简
 Package: com.jibamao.gaodeclean
 Sileodepiction: https://gan-jibamao.github.io/depictions/com.jibamao.gaodeclean.json
 Version: 0.9.150
-Architecture: iphoneos-arm64
-Maintainer: jibamao
-Installed-Size: 516
-Depends: firmware (>= 15.0), mobilesubstrate
-Filename: debs/com.jibamao.gaodeclean_0.9.150_iphoneos-arm64.deb
-Size: 104658
-MD5sum: 926bac0654d454ead527a042661e5794
-SHA1: af17a38ffa6b20d94fd07f8a2500ee3cc08ae025
-SHA256: 6ae4d527b6690983b4433a6c4c5b992c3a1ad34b6f62a4cfb4f2b72c8769aeff
-Section: jibamao-Tweaks
-Description: 高德精简，无设置
-Author: jibamao
-Name: GaodeClean 高德精简
-
-Package: com.jibamao.gaodeclean
-Sileodepiction: https://gan-jibamao.github.io/depictions/com.jibamao.gaodeclean.json
-Version: 0.9.150
 Architecture: iphoneos-arm64e
 Maintainer: jibamao
 Installed-Size: 516
@@ -849,6 +832,23 @@ Size: 104534
 MD5sum: 36d4c6fb6cc3ad7e8e543fdc5528b6be
 SHA1: f0d8c19620c9b0c9a6a052d137811c4fb8230912
 SHA256: 716f1c6148f549e7d1d384f8619e53d5a137b6610475382fe5185966af30bac9
+Section: jibamao-Tweaks
+Description: 高德精简，无设置
+Author: jibamao
+Name: GaodeClean 高德精简
+
+Package: com.jibamao.gaodeclean
+Sileodepiction: https://gan-jibamao.github.io/depictions/com.jibamao.gaodeclean.json
+Version: 0.9.150
+Architecture: iphoneos-arm64
+Maintainer: jibamao
+Installed-Size: 516
+Depends: firmware (>= 15.0), mobilesubstrate
+Filename: debs/com.jibamao.gaodeclean_0.9.150_iphoneos-arm64.deb
+Size: 104658
+MD5sum: 926bac0654d454ead527a042661e5794
+SHA1: af17a38ffa6b20d94fd07f8a2500ee3cc08ae025
+SHA256: 6ae4d527b6690983b4433a6c4c5b992c3a1ad34b6f62a4cfb4f2b72c8769aeff
 Section: jibamao-Tweaks
 Description: 高德精简，无设置
 Author: jibamao
@@ -995,6 +995,24 @@ Section: Tweaks
 Description: 弹壳特攻队游戏辅助 — 看广告奖励直发（9 个入口）
  v0.51.5: 链满级判定 hook（进化优先）+ 满配预设 + 具名属性方法直改
  v0.51.1: 满级技能改为只 hook LearnSkill，不再污染升级候选�
+ 卸载即还原
+Author: 几把毛
+Name: 弹壳特攻队助手
+
+Package: com.minis.dankeprobe
+Sileodepiction: https://gan-jibamao.github.io/depictions/com.minis.dankeprobe.json
+Version: 0.51.6
+Architecture: iphoneos-arm64e
+Maintainer: minis
+Filename: debs/com.minis.dankeprobe_0.51.6_iphoneos-arm64e.deb
+Size: 22932
+MD5sum: bea9e5c8236a5efa4df9f2dcb357f4a2
+SHA1: afaf38fe15e94092dfe9ab0f861c6eedc769800d
+SHA256: 053632632237d5a99babfe3b81e1de94ad8a11c8045acd388083408a054bf872
+Section: Tweaks
+Description: 弹壳特攻队游戏辅助 — 看广告奖励直发（9 个入口）
+ v0.51.6: 适配 5.5.1（更新 GOD 五方法 RVA，修开局闪退）
+ v0.51.5: 链满级判定 hook（进化优先）+ 满配预设 + 具名属性方法直改
  卸载即还原
 Author: 几把毛
 Name: 弹壳特攻队助手
