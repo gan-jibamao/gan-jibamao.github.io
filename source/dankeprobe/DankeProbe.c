@@ -1735,16 +1735,17 @@ static int install_god_hooks(void *uf) {
     // 每个方法先试 5.4.0 表、再试 5.4.1 表，god_addr_ok 通过即挂并 break；
     // 两表都不通过则留给下面的名字兜底。
     {
-        static const unsigned long rva[2][5] = {
-            { 0x454AE1Cu, 0x458D6C8u, 0x471BDFCu, 0x459CCE0u, 0x471EF60u },
-            { 0x4554DC8u, 0x4597674u, 0x47260C0u, 0x45A6C8Cu, 0x4729224u },
+        static const unsigned long rva[3][5] = {
+            { 0x45E86B0u, 0x462CD70u, 0x479EB58u, 0x463BA7Cu, 0x47A1CBCu },   /* 5.5.1 */
+            { 0x4554DC8u, 0x4597674u, 0x47260C0u, 0x45A6C8Cu, 0x4729224u },   /* 5.4.1 */
+            { 0x454AE1Cu, 0x458D6C8u, 0x471BDFCu, 0x459CCE0u, 0x471EF60u },   /* 5.4.0 */
         };
         static const char *nm[5] = { "f0hero", "f1god", "f2atk", "f3move", "f4rng" };
         void *repl[5] = { (void *)f0, (void *)f1, (void *)f2, (void *)f3, (void *)f4 };
         void **orig[5] = { &g_orig_hero_upd, &g_orig_hp, (void **)&g_orig_getvalue, (void **)&g_orig_move, (void **)&g_orig_ccr };
         int i, v;
         for (i = 0; i < 5; i++) {
-            for (v = 0; v < 2; v++) {
+            for (v = 0; v < 3; v++) {
                 unsigned long t = rva[v][i];
                 if (!god_addr_ok(uf, t, i == 0)) {
                     lg("GOD %s: v%d SKIP rva=0x%lx a=%08x", nm[i], v, t, god_rd32(b + t));

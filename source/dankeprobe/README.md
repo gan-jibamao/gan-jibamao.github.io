@@ -1,6 +1,6 @@
 # 弹壳特攻队助手（DankeProbe）源码
 
-《弹壳特攻队》(`com.habby.danke`) iOS 越狱插件源码。当前版本 **0.51.5**。
+《弹壳特攻队》(`com.habby.danke`) iOS 越狱插件源码。当前版本 **0.51.6**。
 
 ## 文件
 
@@ -54,6 +54,7 @@ dpkg-deb --build $W com.minis.dankeprobe_0.51.5_iphoneos-arm64e.deb
 
 | 版本 | 变更 |
 |---|---|
+| 0.51.6 | 适配 5.5.1：GOD 五方法 RVA 更新（修开局闪退） |
 | 0.51.5 | 链满级判定 hook（进化优先）、满配预设、具名属性方法直改 |
 | 0.51.1 | 满级技能只 hook `LearnSkill`，不再污染升级候选池 |
 | 0.49.3 | costType 修正 |
