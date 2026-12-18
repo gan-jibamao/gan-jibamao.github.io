@@ -556,23 +556,6 @@ Name: ColorSubstitute
 Package: com.be-huge.insulation
 Sileodepiction: https://gan-jibamao.github.io/depictions/com.be-huge.insulation.json
 Version: 0.0.3
-Architecture: iphoneos-arm64
-Maintainer: be-huge
-Installed-Size: 484
-Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2)
-Filename: debs/com.be-huge.insulation_0.0.3_iphoneos-arm64.deb
-Size: 57810
-MD5sum: 73404d4650e3d1e099210c5216dc6717
-SHA1: 9cc54cb851309c4e448da948e0f626967d50da37
-SHA256: 48c543616e3eca34a3d90fa682969efaa9e1f39c004533f41d22c6e010033114
-Section: Tweaks
-Description: 解除温控，一切从简即可。代码已开源：https://github.com/be-huge/insulation
-Author: be-huge
-Name: insulation(解除温控)-rootless
-
-Package: com.be-huge.insulation
-Sileodepiction: https://gan-jibamao.github.io/depictions/com.be-huge.insulation.json
-Version: 0.0.3
 Architecture: iphoneos-arm64e
 Maintainer: be-huge
 Installed-Size: 484
@@ -586,6 +569,23 @@ Section: Tweaks
 Description: 解除温控，一切从简即可。代码已开源：https://github.com/be-huge/insulation
 Author: be-huge
 Name: insulation(解除温控)-roothide
+
+Package: com.be-huge.insulation
+Sileodepiction: https://gan-jibamao.github.io/depictions/com.be-huge.insulation.json
+Version: 0.0.3
+Architecture: iphoneos-arm64
+Maintainer: be-huge
+Installed-Size: 484
+Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2)
+Filename: debs/com.be-huge.insulation_0.0.3_iphoneos-arm64.deb
+Size: 57810
+MD5sum: 73404d4650e3d1e099210c5216dc6717
+SHA1: 9cc54cb851309c4e448da948e0f626967d50da37
+SHA256: 48c543616e3eca34a3d90fa682969efaa9e1f39c004533f41d22c6e010033114
+Section: Tweaks
+Description: 解除温控，一切从简即可。代码已开源：https://github.com/be-huge/insulation
+Author: be-huge
+Name: insulation(解除温控)-rootless
 
 Package: com.be-huge.insulation
 Sileodepiction: https://gan-jibamao.github.io/depictions/com.be-huge.insulation.json
@@ -823,23 +823,6 @@ Name: GaodeClean 高德精简
 Package: com.jibamao.gaodeclean
 Sileodepiction: https://gan-jibamao.github.io/depictions/com.jibamao.gaodeclean.json
 Version: 0.9.150
-Architecture: iphoneos-arm64e
-Maintainer: jibamao
-Installed-Size: 516
-Depends: firmware (>= 15.0), mobilesubstrate
-Filename: debs/com.jibamao.gaodeclean_0.9.150_iphoneos-arm64e.deb
-Size: 104534
-MD5sum: 36d4c6fb6cc3ad7e8e543fdc5528b6be
-SHA1: f0d8c19620c9b0c9a6a052d137811c4fb8230912
-SHA256: 716f1c6148f549e7d1d384f8619e53d5a137b6610475382fe5185966af30bac9
-Section: jibamao-Tweaks
-Description: 高德精简，无设置
-Author: jibamao
-Name: GaodeClean 高德精简
-
-Package: com.jibamao.gaodeclean
-Sileodepiction: https://gan-jibamao.github.io/depictions/com.jibamao.gaodeclean.json
-Version: 0.9.150
 Architecture: iphoneos-arm64
 Maintainer: jibamao
 Installed-Size: 516
@@ -849,6 +832,23 @@ Size: 104658
 MD5sum: 926bac0654d454ead527a042661e5794
 SHA1: af17a38ffa6b20d94fd07f8a2500ee3cc08ae025
 SHA256: 6ae4d527b6690983b4433a6c4c5b992c3a1ad34b6f62a4cfb4f2b72c8769aeff
+Section: jibamao-Tweaks
+Description: 高德精简，无设置
+Author: jibamao
+Name: GaodeClean 高德精简
+
+Package: com.jibamao.gaodeclean
+Sileodepiction: https://gan-jibamao.github.io/depictions/com.jibamao.gaodeclean.json
+Version: 0.9.150
+Architecture: iphoneos-arm64e
+Maintainer: jibamao
+Installed-Size: 516
+Depends: firmware (>= 15.0), mobilesubstrate
+Filename: debs/com.jibamao.gaodeclean_0.9.150_iphoneos-arm64e.deb
+Size: 104534
+MD5sum: 36d4c6fb6cc3ad7e8e543fdc5528b6be
+SHA1: f0d8c19620c9b0c9a6a052d137811c4fb8230912
+SHA256: 716f1c6148f549e7d1d384f8619e53d5a137b6610475382fe5185966af30bac9
 Section: jibamao-Tweaks
 Description: 高德精简，无设置
 Author: jibamao
@@ -1038,14 +1038,14 @@ Name: 萝卜助手
 
 Package: com.minis.luobo4
 Sileodepiction: https://gan-jibamao.github.io/depictions/com.minis.luobo4.json
-Version: 2.10.8
+Version: 2.10.39
 Architecture: iphoneos-arm64e
 Maintainer: 几把毛
-Filename: debs/com.minis.luobo4_2.10.8_iphoneos-arm64e.deb
-Size: 23424
-MD5sum: 806492f75b39c5bba13c3343a0221133
-SHA1: dd80e7028e24590c168d4f09c4461e1fed5ffa8d
-SHA256: ca49dfbf068681f6c2be658bd063186df4aef4170daf789a1a96b1adc22a1525
+Filename: debs/com.minis.luobo4_2.10.39_iphoneos-arm64e.deb
+Size: 26042
+MD5sum: b5fcf80d0f3f2d918844ef8e077d0272
+SHA1: 2c635476b81234386019c1713310fa3d7e26a0ff
+SHA256: 99b3494430dc8487e994af231e1fd185dffb28072c900d38b63e87def83efb13
 Section: Tweaks
 Priority: optional
 Description: 保卫萝卜4 辅助
@@ -1057,14 +1057,14 @@ Name: 萝卜助手
 
 Package: com.minis.luobo4
 Sileodepiction: https://gan-jibamao.github.io/depictions/com.minis.luobo4.json
-Version: 2.9.5
+Version: 2.10.8
 Architecture: iphoneos-arm64e
 Maintainer: 几把毛
-Filename: debs/com.minis.luobo4_2.9.5_iphoneos-arm64e.deb
-Size: 10698
-MD5sum: e717c473a97f50edc269d3524d29f7a8
-SHA1: 2c0c22a8c94a9af250ea41fa3e5ae7a49c5b3179
-SHA256: 33e6906bb4a3f2e3a35b9279273c8c673ace25ef2e6eac95576382934b977e61
+Filename: debs/com.minis.luobo4_2.10.8_iphoneos-arm64e.deb
+Size: 23424
+MD5sum: 806492f75b39c5bba13c3343a0221133
+SHA1: dd80e7028e24590c168d4f09c4461e1fed5ffa8d
+SHA256: ca49dfbf068681f6c2be658bd063186df4aef4170daf789a1a96b1adc22a1525
 Section: Tweaks
 Priority: optional
 Description: 保卫萝卜4 辅助
