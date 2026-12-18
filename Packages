@@ -556,23 +556,6 @@ Name: ColorSubstitute
 Package: com.be-huge.insulation
 Sileodepiction: https://gan-jibamao.github.io/depictions/com.be-huge.insulation.json
 Version: 0.0.3
-Architecture: iphoneos-arm64e
-Maintainer: be-huge
-Installed-Size: 484
-Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2)
-Filename: debs/com.be-huge.insulation_0.0.3_iphoneos-arm64e.deb
-Size: 55684
-MD5sum: ab1f86df8034120327cc605912c7b035
-SHA1: a71a39700ffc10e5ce7a85e8862d92410934dc38
-SHA256: 9517499c4907c91362c53301b78b20dcac56b2d6319112502e907910698ff463
-Section: Tweaks
-Description: 解除温控，一切从简即可。代码已开源：https://github.com/be-huge/insulation
-Author: be-huge
-Name: insulation(解除温控)-roothide
-
-Package: com.be-huge.insulation
-Sileodepiction: https://gan-jibamao.github.io/depictions/com.be-huge.insulation.json
-Version: 0.0.3
 Architecture: iphoneos-arm64
 Maintainer: be-huge
 Installed-Size: 484
@@ -586,6 +569,23 @@ Section: Tweaks
 Description: 解除温控，一切从简即可。代码已开源：https://github.com/be-huge/insulation
 Author: be-huge
 Name: insulation(解除温控)-rootless
+
+Package: com.be-huge.insulation
+Sileodepiction: https://gan-jibamao.github.io/depictions/com.be-huge.insulation.json
+Version: 0.0.3
+Architecture: iphoneos-arm64e
+Maintainer: be-huge
+Installed-Size: 484
+Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2)
+Filename: debs/com.be-huge.insulation_0.0.3_iphoneos-arm64e.deb
+Size: 55684
+MD5sum: ab1f86df8034120327cc605912c7b035
+SHA1: a71a39700ffc10e5ce7a85e8862d92410934dc38
+SHA256: 9517499c4907c91362c53301b78b20dcac56b2d6319112502e907910698ff463
+Section: Tweaks
+Description: 解除温控，一切从简即可。代码已开源：https://github.com/be-huge/insulation
+Author: be-huge
+Name: insulation(解除温控)-roothide
 
 Package: com.be-huge.insulation
 Sileodepiction: https://gan-jibamao.github.io/depictions/com.be-huge.insulation.json
@@ -823,23 +823,6 @@ Name: GaodeClean 高德精简
 Package: com.jibamao.gaodeclean
 Sileodepiction: https://gan-jibamao.github.io/depictions/com.jibamao.gaodeclean.json
 Version: 0.9.150
-Architecture: iphoneos-arm64
-Maintainer: jibamao
-Installed-Size: 516
-Depends: firmware (>= 15.0), mobilesubstrate
-Filename: debs/com.jibamao.gaodeclean_0.9.150_iphoneos-arm64.deb
-Size: 104658
-MD5sum: 926bac0654d454ead527a042661e5794
-SHA1: af17a38ffa6b20d94fd07f8a2500ee3cc08ae025
-SHA256: 6ae4d527b6690983b4433a6c4c5b992c3a1ad34b6f62a4cfb4f2b72c8769aeff
-Section: jibamao-Tweaks
-Description: 高德精简，无设置
-Author: jibamao
-Name: GaodeClean 高德精简
-
-Package: com.jibamao.gaodeclean
-Sileodepiction: https://gan-jibamao.github.io/depictions/com.jibamao.gaodeclean.json
-Version: 0.9.150
 Architecture: iphoneos-arm64e
 Maintainer: jibamao
 Installed-Size: 516
@@ -849,6 +832,23 @@ Size: 104534
 MD5sum: 36d4c6fb6cc3ad7e8e543fdc5528b6be
 SHA1: f0d8c19620c9b0c9a6a052d137811c4fb8230912
 SHA256: 716f1c6148f549e7d1d384f8619e53d5a137b6610475382fe5185966af30bac9
+Section: jibamao-Tweaks
+Description: 高德精简，无设置
+Author: jibamao
+Name: GaodeClean 高德精简
+
+Package: com.jibamao.gaodeclean
+Sileodepiction: https://gan-jibamao.github.io/depictions/com.jibamao.gaodeclean.json
+Version: 0.9.150
+Architecture: iphoneos-arm64
+Maintainer: jibamao
+Installed-Size: 516
+Depends: firmware (>= 15.0), mobilesubstrate
+Filename: debs/com.jibamao.gaodeclean_0.9.150_iphoneos-arm64.deb
+Size: 104658
+MD5sum: 926bac0654d454ead527a042661e5794
+SHA1: af17a38ffa6b20d94fd07f8a2500ee3cc08ae025
+SHA256: 6ae4d527b6690983b4433a6c4c5b992c3a1ad34b6f62a4cfb4f2b72c8769aeff
 Section: jibamao-Tweaks
 Description: 高德精简，无设置
 Author: jibamao
@@ -1042,14 +1042,14 @@ Version: 2.10.39
 Architecture: iphoneos-arm64e
 Maintainer: 几把毛
 Filename: debs/com.minis.luobo4_2.10.39_iphoneos-arm64e.deb
-Size: 26042
-MD5sum: b5fcf80d0f3f2d918844ef8e077d0272
-SHA1: 2c635476b81234386019c1713310fa3d7e26a0ff
-SHA256: 99b3494430dc8487e994af231e1fd185dffb28072c900d38b63e87def83efb13
+Size: 26024
+MD5sum: a6b3d57f822331e9df6d93dc5481d122
+SHA1: e70b2e14edd8ed5cadf3537adf626a4910cd7ff4
+SHA256: 99b7b7010b54c0a6b1a564802c7f76397e37066c8f95fd948966b032dcf28a49
 Section: Tweaks
 Priority: optional
 Description: 保卫萝卜4 辅助
- 15 倍速 / 怪物一击必杀 / 建筑秒杀 / 塔出生满级
+ 15 倍速 / 建筑秒杀 / 塔出生满级
  塔伤害 x100 / 萝卜无敌 / 无限体力 / 资源拉满
  卸载插件即自动还原，不留痕迹
 Author: 几把毛
