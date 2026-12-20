@@ -1057,19 +1057,19 @@ Name: 萝卜助手
 
 Package: com.minis.luobo4
 Sileodepiction: https://gan-jibamao.github.io/depictions/com.minis.luobo4.json
-Version: 2.10.8
+Version: 2.11.7
 Architecture: iphoneos-arm64e
 Maintainer: 几把毛
-Filename: debs/com.minis.luobo4_2.10.8_iphoneos-arm64e.deb
-Size: 23424
-MD5sum: 806492f75b39c5bba13c3343a0221133
-SHA1: dd80e7028e24590c168d4f09c4461e1fed5ffa8d
-SHA256: ca49dfbf068681f6c2be658bd063186df4aef4170daf789a1a96b1adc22a1525
+Filename: debs/com.minis.luobo4_2.11.7_iphoneos-arm64e.deb
+Size: 11620
+MD5sum: d84457bd2f3e6b82cd088721d85b2048
+SHA1: f4ba3d19912f59331ee7a7f04177e1cff05261a0
+SHA256: d933064563f5b78fe3dc35b21e9fd6a5b77136ec3de802cf6cf1a0979c2aa9b8
 Section: Tweaks
 Priority: optional
 Description: 保卫萝卜4 辅助
- 15 倍速 / 怪物一击必杀 / 建筑秒杀 / 塔出生满级
- 塔伤害 x100 / 萝卜无敌 / 无限体力 / 资源拉满
+ 15 倍速 / 建筑秒杀 / 萝卜无敌 / 无限体力
+ 精简版 5 个开关：速度 / 建筑秒杀 / 萝卜无敌 / 塔出生满级 / 无限体力
  卸载插件即自动还原，不留痕迹
 Author: 几把毛
 Name: 萝卜助手
