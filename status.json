@@ -87,15 +87,35 @@
         ],
         "removed": []
       }
+    },
+    {
+      "time": "2026-12-24T13:32:35Z",
+      "packages": 67,
+      "fingerprint": "0b73d617ee1e62b1",
+      "changes": {
+        "added": [
+          {
+            "package": "com.initnil.eplayerxcrack",
+            "version": "1.1-1",
+            "name": "EplayerX Crack"
+          }
+        ],
+        "updated": [],
+        "removed": []
+      }
     }
   ],
-  "last_sync": "2026-12-24T05:31:51Z",
-  "package_count": 66,
-  "last_fingerprint": "5f9f395c49a543b8",
+  "last_sync": "2026-12-24T13:32:35Z",
+  "package_count": 67,
+  "last_fingerprint": "0b73d617ee1e62b1",
   "last_packages": {
     "com.initnil.dazzcameracrack": {
       "version": "1.1-1",
       "name": "DazzCamera Crack"
+    },
+    "com.initnil.eplayerxcrack": {
+      "version": "1.1-1",
+      "name": "EplayerX Crack"
     },
     "com.initnil.flreadercrack": {
       "version": "1.1-1",

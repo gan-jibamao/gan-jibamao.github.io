@@ -17,6 +17,23 @@ Author: INITNIL
 Name: DazzCamera Crack
 Sileodepiction: https://jailrepo.initnil.com/api?Package=com.initnil.dazzcameracrack
 
+Package: com.initnil.eplayerxcrack
+Version: 1.1-1
+Architecture: iphoneos-arm64
+Maintainer: INITNIL
+Installed-Size: 1224
+Depends: firmware (>= 15.1), mobilesubstrate
+Filename: debs/com.initnil.eplayerxcrack_1.1-1_iphoneos-arm64.deb
+Size: 416556
+MD5sum: bf889fe7ba2ea1ff0f279ee44598beb3
+SHA1: 95e633505a53c31cd8523f23fa3942c8cdc5e382
+SHA256: 666d034e72e2ffbc30ffb868e59c4a1e3173b44205f74138b5c363f1ff2981c0
+Section: INITNIL-Tweaks
+Description: EplayerX解锁全功能
+Author: INITNIL
+Name: EplayerX Crack
+Sileodepiction: https://jailrepo.initnil.com/api?Package=com.initnil.eplayerxcrack
+
 Package: com.initnil.flreadercrack
 Version: 1.1-1
 Architecture: iphoneos-arm64
