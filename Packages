@@ -1036,25 +1036,6 @@ Name: 弹壳特攻队助手
 
 Package: com.minis.luobo4
 Sileodepiction: https://gan-jibamao.github.io/depictions/com.minis.luobo4.json
-Version: 2.10.10
-Architecture: iphoneos-arm64e
-Maintainer: 几把毛
-Filename: debs/com.minis.luobo4_2.10.10_iphoneos-arm64e.deb
-Size: 23738
-MD5sum: cbe275ef3c755315d5bda09e6b60a493
-SHA1: c8bf4bfa492ee12213cd01fe0c77e199454a05de
-SHA256: 307c387cc2db3f6f4194179b067ac00b6e1927a5de2b4a516181f0882fa07912
-Section: Tweaks
-Priority: optional
-Description: 保卫萝卜4 辅助
- 15 倍速 / 怪物一击必杀 / 建筑秒杀 / 塔出生满级
- 塔伤害 x100 / 萝卜无敌 / 无限体力 / 资源拉满
- 卸载插件即自动还原，不留痕迹
-Author: 几把毛
-Name: 萝卜助手
-
-Package: com.minis.luobo4
-Sileodepiction: https://gan-jibamao.github.io/depictions/com.minis.luobo4.json
 Version: 2.10.39
 Architecture: iphoneos-arm64e
 Maintainer: 几把毛
@@ -1082,6 +1063,25 @@ Size: 11620
 MD5sum: d84457bd2f3e6b82cd088721d85b2048
 SHA1: f4ba3d19912f59331ee7a7f04177e1cff05261a0
 SHA256: d933064563f5b78fe3dc35b21e9fd6a5b77136ec3de802cf6cf1a0979c2aa9b8
+Section: Tweaks
+Priority: optional
+Description: 保卫萝卜4 辅助
+ 15 倍速 / 建筑秒杀 / 萝卜无敌 / 无限体力
+ 精简版 5 个开关：速度 / 建筑秒杀 / 萝卜无敌 / 塔出生满级 / 无限体力
+ 卸载插件即自动还原，不留痕迹
+Author: 几把毛
+Name: 萝卜助手
+
+Package: com.minis.luobo4
+Sileodepiction: https://gan-jibamao.github.io/depictions/com.minis.luobo4.json
+Version: 2.12.5
+Architecture: iphoneos-arm64e
+Maintainer: 几把毛
+Filename: debs/com.minis.luobo4_2.12.5_iphoneos-arm64e.deb
+Size: 11620
+MD5sum: 5fbf76cd492d7079c30664216d50c23b
+SHA1: 29f3b18fc0ebd647c8b4d74aa3e0a78de81d6fe1
+SHA256: 95a12aaa836729187989435f3d5941f838cfe6ff3d2dd42a0bbbbbab1ad3aa5e
 Section: Tweaks
 Priority: optional
 Description: 保卫萝卜4 辅助
