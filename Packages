@@ -505,23 +505,6 @@ Name: ColorSubstitute
 Package: com.82flex.colorsubstitute
 Sileodepiction: https://gan-jibamao.github.io/depictions/com.82flex.colorsubstitute.json
 Version: 0.4.1
-Architecture: iphoneos-arm64e
-Maintainer: 82Flex <82flex@gmail.com>
-Installed-Size: 400
-Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
-Filename: debs/com.82flex.colorsubstitute_0.4.1_iphoneos-arm64e.deb
-Size: 32418
-MD5sum: 6170ad2b20ea8bec0defba96696f32ac
-SHA1: 90b2e8f3ab4f3a7c1ffa15399e7dac7532e35bde
-SHA256: 7c409ded5103294a7a1b8d53df6b0db393a04ebc8ec10151863ed05f35f98b3a
-Section: Tweaks
-Description: Face ID animation colorizer, with a settings panel.
-Author: 82Flex <82flex@gmail.com>
-Name: ColorSubstitute
-
-Package: com.82flex.colorsubstitute
-Sileodepiction: https://gan-jibamao.github.io/depictions/com.82flex.colorsubstitute.json
-Version: 0.4.1
 Architecture: iphoneos-arm64
 Maintainer: 82Flex <82flex@gmail.com>
 Installed-Size: 400
@@ -538,16 +521,16 @@ Name: ColorSubstitute
 
 Package: com.82flex.colorsubstitute
 Sileodepiction: https://gan-jibamao.github.io/depictions/com.82flex.colorsubstitute.json
-Version: 0.4.3
-Architecture: iphoneos-arm64
+Version: 0.4.1
+Architecture: iphoneos-arm64e
 Maintainer: 82Flex <82flex@gmail.com>
-Installed-Size: 416
+Installed-Size: 400
 Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
-Filename: debs/com.82flex.colorsubstitute_0.4.3_iphoneos-arm64.deb
-Size: 34900
-MD5sum: 0f929b559c11a8ee3a4c33719993708c
-SHA1: b49252094c72fbc9f371f8eb2ec40806fe230af8
-SHA256: cb724fad0e522a7ec8c7ba9933e6e0fb634debe3cace7c54c9ed3a82df062fd7
+Filename: debs/com.82flex.colorsubstitute_0.4.1_iphoneos-arm64e.deb
+Size: 32418
+MD5sum: 6170ad2b20ea8bec0defba96696f32ac
+SHA1: 90b2e8f3ab4f3a7c1ffa15399e7dac7532e35bde
+SHA256: 7c409ded5103294a7a1b8d53df6b0db393a04ebc8ec10151863ed05f35f98b3a
 Section: Tweaks
 Description: Face ID animation colorizer, with a settings panel.
 Author: 82Flex <82flex@gmail.com>
@@ -565,6 +548,23 @@ Size: 34846
 MD5sum: 54c2624d62608e5c6841ed4bf72b3d84
 SHA1: e1d4dfcc790827bb271f280eb7afcb56b205c97c
 SHA256: 20deb4cccd941c056a8689fdc541264aaef655f9ae4b5a27a53d9d8b00fab040
+Section: Tweaks
+Description: Face ID animation colorizer, with a settings panel.
+Author: 82Flex <82flex@gmail.com>
+Name: ColorSubstitute
+
+Package: com.82flex.colorsubstitute
+Sileodepiction: https://gan-jibamao.github.io/depictions/com.82flex.colorsubstitute.json
+Version: 0.4.3
+Architecture: iphoneos-arm64
+Maintainer: 82Flex <82flex@gmail.com>
+Installed-Size: 416
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Filename: debs/com.82flex.colorsubstitute_0.4.3_iphoneos-arm64.deb
+Size: 34900
+MD5sum: 0f929b559c11a8ee3a4c33719993708c
+SHA1: b49252094c72fbc9f371f8eb2ec40806fe230af8
+SHA256: cb724fad0e522a7ec8c7ba9933e6e0fb634debe3cace7c54c9ed3a82df062fd7
 Section: Tweaks
 Description: Face ID animation colorizer, with a settings panel.
 Author: 82Flex <82flex@gmail.com>
@@ -805,40 +805,6 @@ Name: 转转找鸡
 
 Package: com.jibamao.gaodeclean
 Sileodepiction: https://gan-jibamao.github.io/depictions/com.jibamao.gaodeclean.json
-Version: 0.9.156
-Architecture: iphoneos-arm64e
-Maintainer: jibamao
-Installed-Size: 516
-Depends: firmware (>= 15.0), mobilesubstrate
-Filename: debs/com.jibamao.gaodeclean_0.9.156_iphoneos-arm64e.deb
-Size: 108106
-MD5sum: 5d60238ea6fb20229393752639869b93
-SHA1: fbc882a1c983912644a989d1181892d7f4e12dd5
-SHA256: 5d8121286d21e51e143708767b99161b85a1917805a45780254e50b816f3ae93
-Section: jibamao-Tweaks
-Description: 高德精简，无设置
-Author: jibamao
-Name: GaodeClean 高德精简
-
-Package: com.jibamao.gaodeclean
-Sileodepiction: https://gan-jibamao.github.io/depictions/com.jibamao.gaodeclean.json
-Version: 0.9.156
-Architecture: iphoneos-arm64
-Maintainer: jibamao
-Installed-Size: 516
-Depends: firmware (>= 15.0), mobilesubstrate
-Filename: debs/com.jibamao.gaodeclean_0.9.156_iphoneos-arm64.deb
-Size: 108240
-MD5sum: 6c90cdd00b72b96261a800f3ba62cec2
-SHA1: 00b3722b770f8cf1516a6dd3c937477ddaeafeb9
-SHA256: 415fab62d881ecdcb4ada3ef50d386fda6fe3a340ecc2935d3567a3969dbbfd5
-Section: jibamao-Tweaks
-Description: 高德精简，无设置
-Author: jibamao
-Name: GaodeClean 高德精简
-
-Package: com.jibamao.gaodeclean
-Sileodepiction: https://gan-jibamao.github.io/depictions/com.jibamao.gaodeclean.json
 Version: 0.9.157
 Architecture: iphoneos-arm64
 Maintainer: jibamao
@@ -874,6 +840,23 @@ Name: GaodeClean 高德精简
 Package: com.jibamao.gaodeclean
 Sileodepiction: https://gan-jibamao.github.io/depictions/com.jibamao.gaodeclean.json
 Version: 0.9.158
+Architecture: iphoneos-arm64e
+Maintainer: jibamao
+Installed-Size: 516
+Depends: firmware (>= 15.0), mobilesubstrate
+Filename: debs/com.jibamao.gaodeclean_0.9.158_iphoneos-arm64e.deb
+Size: 109174
+MD5sum: 2bf471c6a37904fc85194ab454139bc3
+SHA1: f65124895beb4fb691fee3d44e000b4b3716748b
+SHA256: 6097e2028b33570131ed3702bcebb60f28a42aa4da5ae351f22bd7d65e739c4e
+Section: jibamao-Tweaks
+Description: 高德精简，无设置
+Author: jibamao
+Name: GaodeClean 高德精简
+
+Package: com.jibamao.gaodeclean
+Sileodepiction: https://gan-jibamao.github.io/depictions/com.jibamao.gaodeclean.json
+Version: 0.9.158
 Architecture: iphoneos-arm64
 Maintainer: jibamao
 Installed-Size: 516
@@ -890,20 +873,37 @@ Name: GaodeClean 高德精简
 
 Package: com.jibamao.gaodeclean
 Sileodepiction: https://gan-jibamao.github.io/depictions/com.jibamao.gaodeclean.json
-Version: 0.9.158
+Version: 0.9.159
 Architecture: iphoneos-arm64e
 Maintainer: jibamao
 Installed-Size: 516
 Depends: firmware (>= 15.0), mobilesubstrate
-Filename: debs/com.jibamao.gaodeclean_0.9.158_iphoneos-arm64e.deb
-Size: 109174
-MD5sum: 2bf471c6a37904fc85194ab454139bc3
-SHA1: f65124895beb4fb691fee3d44e000b4b3716748b
-SHA256: 6097e2028b33570131ed3702bcebb60f28a42aa4da5ae351f22bd7d65e739c4e
+Filename: debs/com.jibamao.gaodeclean_0.9.159_iphoneos-arm64e.deb
+Size: 109248
+MD5sum: fa2c4e486722cd1ede9a1ee5c36bf0cd
+SHA1: 954bed524a214d065611c7602532c0a654b5a531
+SHA256: 8fb328a00645c61cefdff13906cd85bbf7adf592f9ac0db373be43c31fa5e130
 Section: jibamao-Tweaks
-Description: 高德精简，无设置
+Description: 高德地图界面精简，无设置
 Author: jibamao
-Name: GaodeClean 高德精简
+Name: GaodeClean
+
+Package: com.jibamao.gaodeclean
+Sileodepiction: https://gan-jibamao.github.io/depictions/com.jibamao.gaodeclean.json
+Version: 0.9.159
+Architecture: iphoneos-arm64
+Maintainer: jibamao
+Installed-Size: 516
+Depends: firmware (>= 15.0), mobilesubstrate
+Filename: debs/com.jibamao.gaodeclean_0.9.159_iphoneos-arm64.deb
+Size: 109274
+MD5sum: d80443efd6632c9fe13f749475564d49
+SHA1: b5e03c5bb4e8aeb3a03f5bdfdfe8290e930de73d
+SHA256: a8af212007b0b9604f71d61d50f39bb6a6a1262550fdfcd4709d49b15c9cad89
+Section: jibamao-Tweaks
+Description: 高德地图界面精简，无设置
+Author: jibamao
+Name: GaodeClean
 
 Package: com.jibamao.spsundiro
 Sileodepiction: https://gan-jibamao.github.io/depictions/com.jibamao.spsundiro.json
@@ -993,7 +993,7 @@ SHA1: 4a95bbf86f481427c798a1983c8f185683743f83
 SHA256: 0c2e3c93000846a44220af2de7395744252560ccc461e5b98c09efe5d6f32d84
 Section: Tweaks
 Description: 弹壳特攻队游戏辅助 — 看广告奖励直发（9 个入口）
- v0.51.1: 满级技能改为只 hook LearnSkill，不再污染升级候选�
+ v0.51.1: 满级技能改为只 hook LearnSkill，不再污染升级候选池
  卸载即还原
 Author: 几把毛
 Name: 弹壳特攻队助手
@@ -1011,7 +1011,7 @@ SHA256: 59183c2be0a0f40eed23970a59319a936382553b2a0f4b22252a423da7d69538
 Section: Tweaks
 Description: 弹壳特攻队游戏辅助 — 看广告奖励直发（9 个入口）
  v0.51.5: 链满级判定 hook（进化优先）+ 满配预设 + 具名属性方法直改
- v0.51.1: 满级技能改为只 hook LearnSkill，不再污染升级候选�
+ v0.51.1: 满级技能改为只 hook LearnSkill，不再污染升级候选池
  卸载即还原
 Author: 几把毛
 Name: 弹壳特攻队助手

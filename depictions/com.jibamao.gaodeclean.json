@@ -10,7 +10,7 @@
                 {
                     "class": "DepictionMarkdownView",
                     "useRawFormat": true,
-                    "markdown": "高德精简，无设置"
+                    "markdown": "高德地图界面精简，无设置"
                 }
             ]
         }
