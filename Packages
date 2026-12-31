@@ -471,23 +471,6 @@ Name: Nspeed
 Package: com.82flex.colorsubstitute
 Sileodepiction: https://gan-jibamao.github.io/depictions/com.82flex.colorsubstitute.json
 Version: 0.4.0
-Architecture: iphoneos-arm64e
-Maintainer: 82Flex <82flex@gmail.com>
-Installed-Size: 400
-Depends: mobilesubstrate
-Filename: debs/com.82flex.colorsubstitute_0.4.0_iphoneos-arm64e.deb
-Size: 31218
-MD5sum: ae1d3573fabb1b5537338f889400c414
-SHA1: 624ed11468486fd732631861a7cf40bee2d396af
-SHA256: 7bcbcc111df0f4e07d2f5a4c08147cdc181bd02e1ac88bbfa57ed0f28f76be60
-Section: Tweaks
-Description: Face ID animation colorizer, with a settings panel.
-Author: 82Flex <82flex@gmail.com>
-Name: ColorSubstitute
-
-Package: com.82flex.colorsubstitute
-Sileodepiction: https://gan-jibamao.github.io/depictions/com.82flex.colorsubstitute.json
-Version: 0.4.0
 Architecture: iphoneos-arm64
 Maintainer: 82Flex <82flex@gmail.com>
 Installed-Size: 400
@@ -497,6 +480,23 @@ Size: 31282
 MD5sum: 4a7106571686e4fdff28ddc5c0ccb5b9
 SHA1: 15e49191d4642d4423d70ee4c49d7bd2e58263ae
 SHA256: 490b8e13fec8163a4f720067b955c2d874a87dc9fda14e06187b9a141e89222f
+Section: Tweaks
+Description: Face ID animation colorizer, with a settings panel.
+Author: 82Flex <82flex@gmail.com>
+Name: ColorSubstitute
+
+Package: com.82flex.colorsubstitute
+Sileodepiction: https://gan-jibamao.github.io/depictions/com.82flex.colorsubstitute.json
+Version: 0.4.0
+Architecture: iphoneos-arm64e
+Maintainer: 82Flex <82flex@gmail.com>
+Installed-Size: 400
+Depends: mobilesubstrate
+Filename: debs/com.82flex.colorsubstitute_0.4.0_iphoneos-arm64e.deb
+Size: 31218
+MD5sum: ae1d3573fabb1b5537338f889400c414
+SHA1: 624ed11468486fd732631861a7cf40bee2d396af
+SHA256: 7bcbcc111df0f4e07d2f5a4c08147cdc181bd02e1ac88bbfa57ed0f28f76be60
 Section: Tweaks
 Description: Face ID animation colorizer, with a settings panel.
 Author: 82Flex <82flex@gmail.com>
@@ -539,23 +539,6 @@ Name: ColorSubstitute
 Package: com.82flex.colorsubstitute
 Sileodepiction: https://gan-jibamao.github.io/depictions/com.82flex.colorsubstitute.json
 Version: 0.4.3
-Architecture: iphoneos-arm64
-Maintainer: 82Flex <82flex@gmail.com>
-Installed-Size: 416
-Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
-Filename: debs/com.82flex.colorsubstitute_0.4.3_iphoneos-arm64.deb
-Size: 34900
-MD5sum: 0f929b559c11a8ee3a4c33719993708c
-SHA1: b49252094c72fbc9f371f8eb2ec40806fe230af8
-SHA256: cb724fad0e522a7ec8c7ba9933e6e0fb634debe3cace7c54c9ed3a82df062fd7
-Section: Tweaks
-Description: Face ID animation colorizer, with a settings panel.
-Author: 82Flex <82flex@gmail.com>
-Name: ColorSubstitute
-
-Package: com.82flex.colorsubstitute
-Sileodepiction: https://gan-jibamao.github.io/depictions/com.82flex.colorsubstitute.json
-Version: 0.4.3
 Architecture: iphoneos-arm64e
 Maintainer: 82Flex <82flex@gmail.com>
 Installed-Size: 416
@@ -565,6 +548,23 @@ Size: 34846
 MD5sum: 54c2624d62608e5c6841ed4bf72b3d84
 SHA1: e1d4dfcc790827bb271f280eb7afcb56b205c97c
 SHA256: 20deb4cccd941c056a8689fdc541264aaef655f9ae4b5a27a53d9d8b00fab040
+Section: Tweaks
+Description: Face ID animation colorizer, with a settings panel.
+Author: 82Flex <82flex@gmail.com>
+Name: ColorSubstitute
+
+Package: com.82flex.colorsubstitute
+Sileodepiction: https://gan-jibamao.github.io/depictions/com.82flex.colorsubstitute.json
+Version: 0.4.3
+Architecture: iphoneos-arm64
+Maintainer: 82Flex <82flex@gmail.com>
+Installed-Size: 416
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Filename: debs/com.82flex.colorsubstitute_0.4.3_iphoneos-arm64.deb
+Size: 34900
+MD5sum: 0f929b559c11a8ee3a4c33719993708c
+SHA1: b49252094c72fbc9f371f8eb2ec40806fe230af8
+SHA256: cb724fad0e522a7ec8c7ba9933e6e0fb634debe3cace7c54c9ed3a82df062fd7
 Section: Tweaks
 Description: Face ID animation colorizer, with a settings panel.
 Author: 82Flex <82flex@gmail.com>
@@ -806,23 +806,6 @@ Name: 转转找鸡
 Package: com.jibamao.gaodeclean
 Sileodepiction: https://gan-jibamao.github.io/depictions/com.jibamao.gaodeclean.json
 Version: 0.9.157
-Architecture: iphoneos-arm64
-Maintainer: jibamao
-Installed-Size: 516
-Depends: firmware (>= 15.0), mobilesubstrate
-Filename: debs/com.jibamao.gaodeclean_0.9.157_iphoneos-arm64.deb
-Size: 108172
-MD5sum: 83a8720da135e9c9e7494625b1710c23
-SHA1: ade60e4d76385cf1f9ee5eac1eff2815ebc6560d
-SHA256: 5e15298a1479c0526405f4cb477755bb16b0ee74136a28a7ae9cb3f28e205fe1
-Section: jibamao-Tweaks
-Description: 高德精简，无设置
-Author: jibamao
-Name: GaodeClean 高德精简
-
-Package: com.jibamao.gaodeclean
-Sileodepiction: https://gan-jibamao.github.io/depictions/com.jibamao.gaodeclean.json
-Version: 0.9.157
 Architecture: iphoneos-arm64e
 Maintainer: jibamao
 Installed-Size: 516
@@ -832,6 +815,23 @@ Size: 108120
 MD5sum: 64e51cab2064076a5c2d9cd6afedca10
 SHA1: 8821b35c8b6093dcbc8b8a08a4c62ad58b17d7e0
 SHA256: 956e3125184fbab3471ca2822e92a4c816e20d3d270eefcd2798d1381900a183
+Section: jibamao-Tweaks
+Description: 高德精简，无设置
+Author: jibamao
+Name: GaodeClean 高德精简
+
+Package: com.jibamao.gaodeclean
+Sileodepiction: https://gan-jibamao.github.io/depictions/com.jibamao.gaodeclean.json
+Version: 0.9.157
+Architecture: iphoneos-arm64
+Maintainer: jibamao
+Installed-Size: 516
+Depends: firmware (>= 15.0), mobilesubstrate
+Filename: debs/com.jibamao.gaodeclean_0.9.157_iphoneos-arm64.deb
+Size: 108172
+MD5sum: 83a8720da135e9c9e7494625b1710c23
+SHA1: ade60e4d76385cf1f9ee5eac1eff2815ebc6560d
+SHA256: 5e15298a1479c0526405f4cb477755bb16b0ee74136a28a7ae9cb3f28e205fe1
 Section: jibamao-Tweaks
 Description: 高德精简，无设置
 Author: jibamao
@@ -874,23 +874,6 @@ Name: GaodeClean 高德精简
 Package: com.jibamao.gaodeclean
 Sileodepiction: https://gan-jibamao.github.io/depictions/com.jibamao.gaodeclean.json
 Version: 0.9.159
-Architecture: iphoneos-arm64
-Maintainer: jibamao
-Installed-Size: 516
-Depends: firmware (>= 15.0), mobilesubstrate
-Filename: debs/com.jibamao.gaodeclean_0.9.159_iphoneos-arm64.deb
-Size: 109274
-MD5sum: d80443efd6632c9fe13f749475564d49
-SHA1: b5e03c5bb4e8aeb3a03f5bdfdfe8290e930de73d
-SHA256: a8af212007b0b9604f71d61d50f39bb6a6a1262550fdfcd4709d49b15c9cad89
-Section: jibamao-Tweaks
-Description: 高德地图界面精简，无设置
-Author: jibamao
-Name: GaodeClean
-
-Package: com.jibamao.gaodeclean
-Sileodepiction: https://gan-jibamao.github.io/depictions/com.jibamao.gaodeclean.json
-Version: 0.9.159
 Architecture: iphoneos-arm64e
 Maintainer: jibamao
 Installed-Size: 516
@@ -905,24 +888,22 @@ Description: 高德地图界面精简，无设置
 Author: jibamao
 Name: GaodeClean
 
-Package: com.jibamao.spsundiro
-Sileodepiction: https://gan-jibamao.github.io/depictions/com.jibamao.spsundiro.json
-Version: 1.2.3
-Architecture: iphoneos-arm64e
+Package: com.jibamao.gaodeclean
+Sileodepiction: https://gan-jibamao.github.io/depictions/com.jibamao.gaodeclean.json
+Version: 0.9.159
+Architecture: iphoneos-arm64
 Maintainer: jibamao
-Installed-Size: 220
-Depends: mobilesubstrate
-Conflicts: com.huayuarc.spsundiro
-Replaces: com.huayuarc.spsundiro
-Filename: debs/com.jibamao.spsundiro_1.2.3_iphoneos-arm64e.deb
-Size: 23634
-MD5sum: a03b00b3a8cd0723bce3fd31212165f7
-SHA1: f8100c40b2eeaab095686fb6f044a21f9c1630a3
-SHA256: 60f1e1d017a777c0dd0b8a8500f4b4fe7edf6cae455bdd262fa046685957b94d
-Section: Tweaks
-Description: 新大洲本田蓝牙无感解锁，直接跑在 SpringBoard 内，不依赖官方 App。解锁协议完全离线（49 组配对 + 4 帧报文），不联网、不采集数据。安全阀：创建 /var/mobile/Library/Preferences/com.jibamao.spsundiro.off 后注销桌面即停用。
+Installed-Size: 516
+Depends: firmware (>= 15.0), mobilesubstrate
+Filename: debs/com.jibamao.gaodeclean_0.9.159_iphoneos-arm64.deb
+Size: 109274
+MD5sum: d80443efd6632c9fe13f749475564d49
+SHA1: b5e03c5bb4e8aeb3a03f5bdfdfe8290e930de73d
+SHA256: a8af212007b0b9604f71d61d50f39bb6a6a1262550fdfcd4709d49b15c9cad89
+Section: jibamao-Tweaks
+Description: 高德地图界面精简，无设置
 Author: jibamao
-Name: Sundiro BLE Unlock (SpringBoard)
+Name: GaodeClean
 
 Package: com.jibamao.spsundiro
 Sileodepiction: https://gan-jibamao.github.io/depictions/com.jibamao.spsundiro.json
@@ -938,6 +919,25 @@ Size: 23668
 MD5sum: 8e0de22c97fe9f408ec7100748710a78
 SHA1: 608e0ddc53222dc6a515b4c56174d4f07dd26d6c
 SHA256: 7855fa626de6f152789e943da14da4f50cee4445afaae8bfde9d4761f7bef270
+Section: Tweaks
+Description: 新大洲本田蓝牙无感解锁，直接跑在 SpringBoard 内，不依赖官方 App。解锁协议完全离线（49 组配对 + 4 帧报文），不联网、不采集数据。安全阀：创建 /var/mobile/Library/Preferences/com.jibamao.spsundiro.off 后注销桌面即停用。
+Author: jibamao
+Name: Sundiro BLE Unlock (SpringBoard)
+
+Package: com.jibamao.spsundiro
+Sileodepiction: https://gan-jibamao.github.io/depictions/com.jibamao.spsundiro.json
+Version: 1.2.3
+Architecture: iphoneos-arm64e
+Maintainer: jibamao
+Installed-Size: 220
+Depends: mobilesubstrate
+Conflicts: com.huayuarc.spsundiro
+Replaces: com.huayuarc.spsundiro
+Filename: debs/com.jibamao.spsundiro_1.2.3_iphoneos-arm64e.deb
+Size: 23634
+MD5sum: a03b00b3a8cd0723bce3fd31212165f7
+SHA1: f8100c40b2eeaab095686fb6f044a21f9c1630a3
+SHA256: 60f1e1d017a777c0dd0b8a8500f4b4fe7edf6cae455bdd262fa046685957b94d
 Section: Tweaks
 Description: 新大洲本田蓝牙无感解锁，直接跑在 SpringBoard 内，不依赖官方 App。解锁协议完全离线（49 组配对 + 4 帧报文），不联网、不采集数据。安全阀：创建 /var/mobile/Library/Preferences/com.jibamao.spsundiro.off 后注销桌面即停用。
 Author: jibamao
